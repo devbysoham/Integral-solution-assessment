@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-engineering-assessment"
+version = "1.0.0"
+description = "Token optimization, production debugging framework, and CI/CD pipelines for agent workflows."
+authors = [{ name = "AI Engineering Candidate" }]
+dependencies = [
+    "tiktoken>=0.7.0",
+    "pydantic>=2.0.0",
+    "structlog>=23.1.0",
+    "rich>=13.0.0"
+]
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
